@@ -1,16 +1,22 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SHMTECHNOLOGY/SHMTECHNOLOGY** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🚀 SHM Technology
 
-Here are some ideas to get you started:
+### Building Modern Websites • AI • Open Source • Cyber Security
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Welcome+to+SHM+Technology;Web+Developer;Open+Source+Developer;Building+Modern+Projects;Always+Learning+New+Technology" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🌍 From Uttar Pradesh, India
+- 💻 Passionate Web Developer
+- 🚀 Founder of SHM Technology
+- 🤖 Currently Building **SHM SHOP**
+- 📚 Learning AI, Firebase & Cyber Security
+- ❤️ Love Open Source Projects
+
+---
