@@ -20,3 +20,33 @@
 - ❤️ Love Open Source Projects
 
 ---
+
+- ## 🚀 Tech Stack
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,firebase,github,vscode,git" />
+
+</p>
+
+---
+
+## 📌 Current Projects
+
+- 🚀 SHM SHOP
+- 🌐 SHM Technology Website
+- 🔥 Firebase Integration
+- 🤖 AI Projects
+- 📱 Modern Web Applications
+
+---
+
+## 🎯 Goals
+
+- ✅ Become Full Stack Developer
+- ✅ Build Professional Open Source Projects
+- ✅ Learn AI Development
+- ✅ Learn Cyber Security
+- ✅ Create SHM Technology Brand
+
+---
