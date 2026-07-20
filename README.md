@@ -50,3 +50,46 @@
 - ✅ Create SHM Technology Brand
 
 ---
+## 📊 GitHub Stats
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SHMTECHNOLOGY&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=SHMTECHNOLOGY&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🌍 Connect With Me
+
+- 💻 GitHub: https://github.com/SHMTECHNOLOGY
+- 📧 Email: yourmail@gmail.com
+- 🌐 Website: Coming Soon...
+- 🚀 SHM Technology
+
+---
+
+⭐ Thanks for visiting my profile!
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=SHMTECHNOLOGY&theme=algolia&no-frame=true&row=1&column=6" />
+</p>
+
+---
+
+<p align="center">
+<img src="https://komarev.com/ghpvc/?username=SHMTECHNOLOGY&label=Profile%20Views&color=22c55e&style=for-the-badge" />
+</p>
+
+<div align="center">
+
+### 🚀 Thanks for Visiting SHM Technology
+
+**Keep Learning • Keep Building • Never Give Up**
+
+</div>
