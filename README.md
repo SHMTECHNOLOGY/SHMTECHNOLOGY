@@ -18,16 +18,12 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-const shmTechnology = {
-  founder: "SHM Technology",
-  location: "Uttar Pradesh, India 🌍",
-  role: "Web Developer & Open Source Enthusiast",
-  currentFocus: ["SHM SHOP 🛒", "Modern Web Apps 🌐", "Firebase 🔥"],
-  learning: ["Full Stack Development", "AI Development 🤖", "Cyber Security 🔐"],
-  motto: "Keep Learning • Keep Building • Never Give Up"
-};
-```
+- 🌍 From **Uttar Pradesh, India**
+- 🚀 Founder of **SHM Technology**
+- 💻 Passionate **Web Developer** & **Open Source** Contributor
+- 🛒 Currently running **SHM SHOP** & building **SHM Mart**
+- 📚 Learning **Full Stack Development**, **AI**, **Firebase** & **Cyber Security**
+- ⚡ Motto: *Keep Learning • Keep Building • Never Give Up*
 
 ---
 
@@ -48,19 +44,20 @@ const shmTechnology = {
 
 ## 📌 Featured Projects
 
-| Project | Description | Status |
-| :--- | :--- | :---: |
-| 🛒 **SHM SHOP** | Modern e-commerce web application built with Firebase | ![In Progress](https://img.shields.io/badge/In%20Progress-22c55e?style=flat-square) |
-| 🌐 **SHM Technology Website** | Official brand portfolio and tech hub | ![Building](https://img.shields.io/badge/Building-3b82f6?style=flat-square) |
-| 🔥 **Firebase Integrations** | Auth, real-time database & cloud backend templates | ![Active](https://img.shields.io/badge/Active-f59e0b?style=flat-square) |
-| 🤖 **AI Projects** | Experimental AI tools & web integrations | ![Exploring](https://img.shields.io/badge/Exploring-8b5cf6?style=flat-square) |
+| Project | Status |
+| :--- | :---: |
+| 🛒 **SHM SHOP** | ![Active](https://img.shields.io/badge/Active-22c55e?style=flat-square) |
+| 🛍️ **SHM Mart** | ![Building](https://img.shields.io/badge/Building-3b82f6?style=flat-square) |
+| 🔥 **Firebase Integrations** | ![Active](https://img.shields.io/badge/Active-f59e0b?style=flat-square) |
+| 🤖 **AI Projects** | ![Exploring](https://img.shields.io/badge/Exploring-8b5cf6?style=flat-square) |
 
 ---
 
 ## 🎯 Roadmap & Goals
 
 - [x] Launch **SHM Technology** brand on GitHub
-- [ ] Complete & deploy **SHM SHOP**
+- [x] Launch **SHM SHOP**
+- [ ] Complete & deploy **SHM Mart**
 - [ ] Master Full Stack Development
 - [ ] Build & contribute to impactful Open Source projects
 - [ ] Dive deep into AI Development & Cyber Security
@@ -91,21 +88,7 @@ const shmTechnology = {
 ## 🌍 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/SHMTECHNOLOGY" target="_blank">
-    <img src="https://img.icons8.com/color/40/github--v1.png" alt="GitHub" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.instagram.com/shmtechnoloy?fqnt=bzkzYThsYjFza21u" target="_blank">
-    <img src="https://img.icons8.com/color/40/instagram-new.png" alt="Instagram" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://wa.me/918934865727" target="_blank">
-    <img src="https://img.icons8.com/color/40/whatsapp.png" alt="WhatsApp" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/SHMTECHNOLOGY" target="_blank">
-    <img src="https://img.icons8.com/color/40/twitterx.png" alt="X" />
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="mailto:yourmail@gmail.com">
-    <img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email" />
-  </a>
+  <a href="https://github.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/github--v1.png" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/shmtechnoloy?fqnt=bzkzYThsYjFza21u" target="_blank"><img src="https://img.icons8.com/color/40/instagram-new.png" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;<a href="https://wa.me/918934865727" target="_blank"><img src="https://img.icons8.com/color/40/whatsapp.png" alt="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/twitterx.png" alt="X" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:yourmail@gmail.com"><img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email" /></a>
 </p>
 
 <p align="center">
