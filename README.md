@@ -65,6 +65,9 @@
 ## 🌍 Connect With Me
 
 - 💻 GitHub: https://github.com/SHMTECHNOLOGY
+- Instagram: https://www.instagram.com/shmtechnoloy?fqnt=bzkzYThsYjFza21u
+- WhatsApp: https://wa.me/918934865727
+- X : https://x.com/SHMTECHNOLOGY
 - 📧 Email: yourmail@gmail.com
 - 🌐 Website: Coming Soon...
 - 🚀 SHM Technology
