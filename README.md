@@ -5,36 +5,34 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Welcome+to+SHM+Technology!;Full-Stack+Web+Developer+%F0%9F%92%BB;Founder+of+SHM+Technology+%F0%9F%9A%80;Exploring+AI%2C+Firebase+%26+Cyber+Security+%F0%9F%94%90;Always+Learning+%E2%80%A2+Always+Building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Welcome+to+SHM+Technology!;Building+Modern+Web+Solutions+%F0%9F%92%BB;Creators+of+SHM+SHOP+%26+SHM+Mart+%F0%9F%9B%92;Innovating+in+AI%2C+Firebase+%26+Cyber+Security+%F0%9F%94%90;Open+Source+%E2%80%A2+Scalable+Tech" alt="Typing SVG" />
 </p>
 
-<!-- Profile Views & Badges -->
+<!-- Location Badge -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=SHMTECHNOLOGY&label=Profile%20Views&color=22c55e&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/badge/Location-Uttar%20Pradesh%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=22c55e" alt="Location" />
+  <img src="https://img.shields.io/badge/Headquarters-Uttar%20Pradesh%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=22c55e" alt="Location" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 🏢 About Us
 
-- 🌍 From **Uttar Pradesh, India**
-- 🚀 Founder of **SHM Technology**
-- 💻 Passionate **Web Developer** & **Open Source** Contributor
-- 🛒 Currently running **SHM SHOP** & building **SHM Mart**
-- 📚 Learning **Full Stack Development**, **AI**, **Firebase** & **Cyber Security**
-- ⚡ Motto: *Keep Learning • Keep Building • Never Give Up*
+- 🌍 Based in **Uttar Pradesh, India**
+- 🚀 **SHM Technology** is a tech organization focused on modern web applications, AI, and Open Source software
+- 🛒 Currently operating **SHM SHOP** and developing **SHM Mart**
+- 🔐 Dedicated to building scalable **Full-Stack**, **Firebase**, **AI**, and **Cyber Security** solutions
+- ⚡ Vision: *Keep Innovating • Keep Building • Empowering Digital Growth*
 
 ---
 
-## 🚀 Tech Stack & Tools
+## 🚀 Our Tech Stack & Tools
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,firebase,git,github,vscode&theme=dark" alt="Tech Stack" />
 </p>
 
 <p align="center">
-  <b>Currently Exploring:</b>&nbsp;
+  <b>Focus Areas:</b>&nbsp;
   <img src="https://img.shields.io/badge/AI_Development-22C55E?style=flat-square&logo=openai&logoColor=white" />
   <img src="https://img.shields.io/badge/Cyber_Security-0F172A?style=flat-square&logo=kalilinux&logoColor=22C55E" />
   <img src="https://img.shields.io/badge/Full_Stack-1E293B?style=flat-square&logo=react&logoColor=61DAFB" />
@@ -53,14 +51,13 @@
 
 ---
 
-## 🎯 Roadmap & Goals
+## 🎯 Company Roadmap
 
-- [x] Launch **SHM Technology** brand on GitHub
+- [x] Establish **SHM Technology** on GitHub
 - [x] Launch **SHM SHOP**
 - [ ] Complete & deploy **SHM Mart**
-- [ ] Master Full Stack Development
-- [ ] Build & contribute to impactful Open Source projects
-- [ ] Dive deep into AI Development & Cyber Security
+- [ ] Build scalable Full-Stack & Open Source products
+- [ ] Expand into AI Development & Cyber Security solutions
 
 ---
 
@@ -85,7 +82,7 @@
 
 ---
 
-## 🌍 Connect With Me
+## 🌍 Connect With Us
 
 <p align="center">
   <a href="https://github.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/github--v1.png" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/shmtechnoloy?fqnt=bzkzYThsYjFza21u" target="_blank"><img src="https://img.icons8.com/color/40/instagram-new.png" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;<a href="https://wa.me/918934865727" target="_blank"><img src="https://img.icons8.com/color/40/whatsapp.png" alt="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/twitterx.png" alt="X" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:yourmail@gmail.com"><img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email" /></a>
@@ -95,7 +92,12 @@
   🌐 <b>Website:</b> Coming Soon... &nbsp;|&nbsp; 🚀 <b>SHM Technology</b>
 </p>
 
+<!-- Profile Views -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SHMTECHNOLOGY&label=Profile%20Views&color=22c55e&style=for-the-badge" alt="Profile Views" />
+</p>
+
 <!-- Footer Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:1e293b,100:0f172a&height=110&section=footer&text=Thanks%20for%20Visiting!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:1e293b,100:0f172a&height=110&section=footer&text=Thanks%20for%20Visiting%20SHM%20Technology!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
 </p>
