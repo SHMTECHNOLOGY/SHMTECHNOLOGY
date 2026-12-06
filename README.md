@@ -88,4 +88,34 @@
 ## 📊 GitHub Activity & Streak
 
 <p align="center">
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SHMTECHNOLOGY&bg_color=0d1117&color=3b82f6&line=3b82f6&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph" />
+</p>
 
+<p align="center">
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SHMTECHNOLOGY&theme=tokyonight&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6" alt="GitHub Streak" />
+</p>
+
+<!-- Neon Blue Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:3b82f6,100:0f172a&height=3" width="100%" />
+</p>
+
+## 🌍 Connect With Us
+
+<p align="center">
+  <a href="https://github.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/github--v1.png" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/shmtechnoloy?fqnt=bzkzYThsYjFza21u" target="_blank"><img src="https://img.icons8.com/color/40/instagram-new.png" alt="Instagram" /></a>&nbsp;&nbsp;&nbsp;<a href="https://wa.me/918934865727" target="_blank"><img src="https://img.icons8.com/color/40/whatsapp.png" alt="WhatsApp" /></a>&nbsp;&nbsp;&nbsp;<a href="https://x.com/SHMTECHNOLOGY" target="_blank"><img src="https://img.icons8.com/color/40/twitterx.png" alt="X" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:yourmail@gmail.com"><img src="https://img.icons8.com/color/40/gmail-new.png" alt="Email" /></a>
+</p>
+
+<p align="center">
+  🌐 <b>Website:</b> Coming Soon... &nbsp;|&nbsp; 🚀 <b>SHM Technology</b>
+</p>
+
+<!-- Profile Views -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SHMTECHNOLOGY&label=Profile%20Views&color=2563eb&style=for-the-badge" alt="Profile Views" />
+</p>
+
+<!-- Footer Wave Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,55:0f172a,100:050b14&height=120&section=footer&text=Thanks%20for%20Visiting%20SHM%20Technology!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=68" width="100%" />
+</p>
