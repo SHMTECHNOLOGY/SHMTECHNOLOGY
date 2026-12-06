@@ -1,29 +1,37 @@
-<!-- Header Wave Banner -->
+<!-- Animated Neon Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:22c55e&height=200&section=header&text=SHM%20Technology&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Building%20Modern%20Websites%20%E2%80%A2%20AI%20%E2%80%A2%20Open%20Source%20%E2%80%A2%20Cyber%20Security&descAlignY=62&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050b14,45:0f172a,100:16a34a&height=220&section=header&text=SHM%20Technology&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Modern%20Web%20Solutions%20%E2%80%A2%20AI%20%E2%80%A2%20Open%20Source%20%E2%80%A2%20Cyber%20Security&descAlignY=63&descSize=16" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Welcome+to+SHM+Technology!;Building+Modern+Web+Solutions+%F0%9F%92%BB;Creators+of+SHM+SHOP+%26+SHM+Mart+%F0%9F%9B%92;Innovating+in+AI%2C+Firebase+%26+Cyber+Security+%F0%9F%94%90;Open+Source+%E2%80%A2+Scalable+Tech" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=22C55E&center=true&vCenter=true&width=720&lines=Welcome+to+SHM+Technology!;Building+Scalable+Web+Applications+%F0%9F%92%BB;Creators+of+SHM+SHOP+%26+SHM+Mart+%F0%9F%9B%92;Innovating+in+AI%2C+Firebase+%26+Cyber+Security+%F0%9F%94%90;Open+Source+%E2%80%A2+Future-Ready+Tech" alt="Typing SVG" />
 </p>
 
-<!-- Location Badge -->
+<!-- Badges -->
 <p align="center">
   <img src="https://img.shields.io/badge/Headquarters-Uttar%20Pradesh%2C%20India-0f172a?style=for-the-badge&logo=googlemaps&logoColor=22c55e" alt="Location" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%7C%20AI%20%7C%20Security-0f172a?style=for-the-badge&logo=probot&logoColor=22c55e" alt="Focus" />
 </p>
 
----
+<!-- Neon Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
+</p>
 
 ## 🏢 About Us
 
-- 🌍 Based in **Uttar Pradesh, India**
-- 🚀 **SHM Technology** is a tech organization focused on modern web applications, AI, and Open Source software
-- 🛒 Currently operating **SHM SHOP** and developing **SHM Mart**
-- 🔐 Dedicated to building scalable **Full-Stack**, **Firebase**, **AI**, and **Cyber Security** solutions
-- ⚡ Vision: *Keep Innovating • Keep Building • Empowering Digital Growth*
+> **SHM Technology** ek forward-thinking tech organization hai jo modern web applications, AI tools, aur Open Source solutions build karti hai.
 
----
+- 🌍 **Headquarters:** Uttar Pradesh, India
+- 🛒 **Flagship Products:** Currently operating **SHM SHOP** and developing **SHM Mart**
+- 🔐 **Core Expertise:** Full-Stack Web Development, Firebase, AI, & Cyber Security
+- ⚡ **Vision:** *Keep Innovating • Keep Building • Empowering Digital Growth*
+
+<!-- Neon Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
+</p>
 
 ## 🚀 Our Tech Stack & Tools
 
@@ -32,24 +40,33 @@
 </p>
 
 <p align="center">
-  <b>Focus Areas:</b>&nbsp;
-  <img src="https://img.shields.io/badge/AI_Development-22C55E?style=flat-square&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cyber_Security-0F172A?style=flat-square&logo=kalilinux&logoColor=22C55E" />
-  <img src="https://img.shields.io/badge/Full_Stack-1E293B?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/AI_Development-0f172a?style=for-the-badge&logo=openai&logoColor=22c55e" />
+  <img src="https://img.shields.io/badge/Cyber_Security-0f172a?style=for-the-badge&logo=kalilinux&logoColor=22c55e" />
+  <img src="https://img.shields.io/badge/Full_Stack-0f172a?style=for-the-badge&logo=react&logoColor=22c55e" />
 </p>
 
----
+<!-- Neon Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
+</p>
 
 ## 📌 Featured Projects
 
+<div align="center">
+
 | Project | Status |
 | :--- | :---: |
-| 🛒 **SHM SHOP** | ![Active](https://img.shields.io/badge/Active-22c55e?style=flat-square) |
-| 🛍️ **SHM Mart** | ![Building](https://img.shields.io/badge/Building-3b82f6?style=flat-square) |
-| 🔥 **Firebase Integrations** | ![Active](https://img.shields.io/badge/Active-f59e0b?style=flat-square) |
-| 🤖 **AI Projects** | ![Exploring](https://img.shields.io/badge/Exploring-8b5cf6?style=flat-square) |
+| 🛒 **SHM SHOP** | ![Active](https://img.shields.io/badge/Active-22c55e?style=for-the-badge) |
+| 🛍️ **SHM Mart** | ![Building](https://img.shields.io/badge/Building-3b82f6?style=for-the-badge) |
+| 🔥 **Firebase Integrations** | ![Active](https://img.shields.io/badge/Active-f59e0b?style=for-the-badge) |
+| 🤖 **AI Projects** | ![Exploring](https://img.shields.io/badge/Exploring-8b5cf6?style=for-the-badge) |
 
----
+</div>
+
+<!-- Neon Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
+</p>
 
 ## 🎯 Company Roadmap
 
@@ -59,28 +76,25 @@
 - [ ] Build scalable Full-Stack & Open Source products
 - [ ] Expand into AI Development & Cyber Security solutions
 
----
+<!-- Neon Divider -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
+</p>
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity & Streak
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SHMTECHNOLOGY&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHMTECHNOLOGY&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SHMTECHNOLOGY&bg_color=0d1117&color=22c55e&line=22c55e&point=ffffff&area=true&hide_border=true" width="95%" alt="Activity Graph" />
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SHMTECHNOLOGY&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=SHMTECHNOLOGY&theme=tokyonight&hide_border=true&background=0d1117&ring=22c55e&fire=22c55e&currStreakLabel=22c55e" alt="GitHub Streak" />
 </p>
 
----
-
-## 🏆 GitHub Trophies
-
+<!-- Neon Divider -->
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SHMTECHNOLOGY&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,50:22c55e,100:0f172a&height=3" width="100%" />
 </p>
-
----
 
 ## 🌍 Connect With Us
 
@@ -99,5 +113,5 @@
 
 <!-- Footer Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:1e293b,100:0f172a&height=110&section=footer&text=Thanks%20for%20Visiting%20SHM%20Technology!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=65" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:16a34a,55:0f172a,100:050b14&height=120&section=footer&text=Thanks%20for%20Visiting%20SHM%20Technology!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=68" width="100%" />
 </p>
