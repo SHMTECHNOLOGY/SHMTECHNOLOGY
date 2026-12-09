@@ -1,11 +1,11 @@
 <!-- Animated Brand Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050b14,45:0f172a,100:2563eb&height=220&section=header&text=SHM%20Technology&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Services%20%7C%20Solutions&descAlignY=63&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050b14,45:0f172a,100:2563eb&height=220&section=header&text=ARJM%20Software&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Technology%20%7C%20Development%20%7C%20Services%20%7C%20Solutions&descAlignY=63&descSize=16" width="100%" />
 </p>
 
 <!-- Typing Animation -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Welcome+to+SHM+Technology!;Build+%E2%80%A2+Develop+%E2%80%A2+Deploy+%E2%80%A2+Grow;Creators+of+SHM+SHOP+%26+SHMMART+%F0%9F%9B%92;Web+%7C+App+%7C+Cloud+%7C+AI+%7C+Cyber+Security;Empowering+Digital+Growth+Worldwide" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=720&lines=Welcome+to+ARJM+Software!;Build+%E2%80%A2+Develop+%E2%80%A2+Deploy+%E2%80%A2+Grow;Creators+of+SHM+SHOP+%26+SHMMART+%F0%9F%9B%92;Web+%7C+App+%7C+Cloud+%7C+AI+%7C+Cyber+Security;Empowering+Digital+Growth+Worldwide" alt="Typing SVG" />
 </p>
 
 <!-- Badges -->
@@ -21,10 +21,10 @@
 
 ## 🏢 About Us
 
-> **SHM Technology** is a forward-thinking technology organization dedicated to building modern web & app solutions, AI tools, cloud infrastructure, and open-source software.
+> **ARJM Software** is a forward-thinking technology organization dedicated to building modern web & app solutions, AI tools, cloud infrastructure, and open-source software.
 
 - 🌍 **Headquarters:** Uttar Pradesh, India
-- 🛒 **Flagship Products:** Currently operating **SHM SHOP**, developing **SHMMART**, and building the **SHM Technology Website & App**
+- 🛒 **Flagship Products:** Currently operating **SHM SHOP**, developing **SHMMART**, and building the **ARJM Software Website & App**
 - 💼 **Core Services:** Web Development, App Development, Cloud & Hosting, IT Services, and Digital Solutions
 - 🔐 **Focus Areas:** Full-Stack Development, Firebase, Artificial Intelligence, and Cyber Security
 - ⚡ **Vision:** *Build • Develop • Deploy • Grow*
@@ -60,7 +60,7 @@
 | :--- | :---: |
 | 🛒 **SHM SHOP** | ![Active](https://img.shields.io/badge/Active-22c55e?style=for-the-badge) |
 | 🛍️ **SHMMART** | ![Building](https://img.shields.io/badge/Building-3b82f6?style=for-the-badge) |
-| 🌐 **SHM Technology (Website & App)** | ![In Progress](https://img.shields.io/badge/In%20Progress-0ea5e9?style=for-the-badge) |
+| 🌐 **ARJM Software (Website & App)** | ![In Progress](https://img.shields.io/badge/In%20Progress-0ea5e9?style=for-the-badge) |
 | 🔥 **Firebase Integrations** | ![Active](https://img.shields.io/badge/Active-f59e0b?style=for-the-badge) |
 | 🤖 **AI Projects** | ![Exploring](https://img.shields.io/badge/Exploring-8b5cf6?style=for-the-badge) |
 
@@ -73,10 +73,10 @@
 
 ## 🎯 Company Roadmap
 
-- [x] Establish **SHM Technology** on GitHub
+- [x] Establish **ARJM Software** on GitHub
 - [x] Launch **SHM SHOP**
 - [ ] Complete and deploy **SHMMART**
-- [ ] Launch **SHM Technology Website & App**
+- [ ] Launch **ARJM Software Website & App**
 - [ ] Build scalable Full-Stack and Open Source products
 - [ ] Expand into AI Development and Cyber Security solutions
 
@@ -107,7 +107,7 @@
 </p>
 
 <p align="center">
-  🌐 <b>Website:</b> Coming Soon... &nbsp;|&nbsp; 🚀 <b>SHM Technology</b>
+  🌐 <b>Website:</b> Coming Soon... &nbsp;|&nbsp; 🚀 <b>ARJM Software</b>
 </p>
 
 <!-- Profile Views -->
@@ -117,5 +117,5 @@
 
 <!-- Footer Wave Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,55:0f172a,100:050b14&height=120&section=footer&text=Thanks%20for%20Visiting%20SHM%20Technology!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=68" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563eb,55:0f172a,100:050b14&height=120&section=footer&text=Thanks%20for%20Visiting%20ARJM%20Software!%20%E2%AD%90&fontSize=20&fontColor=ffffff&fontAlignY=68" width="100%" />
 </p>
